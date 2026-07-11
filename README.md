@@ -7,16 +7,16 @@ The goal was to identify the most effective model for classifying fashion items 
 Four models were built and evaluated:
 
 1. **Convolutional Neural Network (CNN)**
-2. - A 4-layer CNN architecture using ReLU activations, batch normalization, max pooling, and dropout for regularization, with a fully connected classification head trained using the Adam optimizer and categorical cross-entropy loss. Multiple hyperparameter configurations (batch sizes of 128/256, epochs ranging from 20–100) were tested to find the optimal setup.
+   - A 4-layer CNN architecture using ReLU activations, batch normalization, max pooling, and dropout for regularization, with a fully connected classification head trained using the Adam optimizer and categorical cross-entropy loss. Multiple hyperparameter configurations (batch sizes of 128/256, epochs ranging from 20–100) were tested to find the optimal setup.
 
 3. **CNN-PCA-SVM**
-4. - Uses the CNN for feature extraction, applies Principal Component Analysis (PCA) to reduce dimensionality, and classifies the reduced feature set with a Support Vector Machine, testing linear, polynomial, and RBF kernels.
+   - Uses the CNN for feature extraction, applies Principal Component Analysis (PCA) to reduce dimensionality, and classifies the reduced feature set with a Support Vector Machine, testing linear, polynomial, and RBF kernels.
 
-5. **CNN-Random Forest**
-6. - Combines CNN-extracted features with a Random Forest classifier to leverage ensemble learning for more robust predictions.
+4. **CNN-Random Forest**
+   - Combines CNN-extracted features with a Random Forest classifier to leverage ensemble learning for more robust predictions.
 
-7. **CNN-XGBoost**
-8. - Feeds the CNN's penultimate layer outputs into an XGBoost classifier, combining deep feature extraction with gradient-boosted decision trees.
+5. **CNN-XGBoost**
+   - Feeds the CNN's penultimate layer outputs into an XGBoost classifier, combining deep feature extraction with gradient-boosted decision trees.
 
 Each model was assessed on accuracy, F1 score, and training time, 
 along with confusion matrices and classification reports to analyze misclassification patterns across classes.
